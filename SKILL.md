@@ -7,6 +7,14 @@ description: Use when creating, renaming, reorganizing, or reviewing files, dire
 
 When choosing or evaluating an element’s name or location, identify its responsibility and the meaning already supplied by its surrounding scope. Apply this to files, directories, modules, namespaces, packages, crates, types, functions, and methods.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 設計 | ファイル・モジュール・型などの名前と責務を決める |
+| 実装 | ファイル・モジュール・型などを命名・改名する |
+| レビュー | 名前と責務の対応をレビューする |
+
 ## Responsibility
 
 Identify the responsibility before choosing its scope or name.
